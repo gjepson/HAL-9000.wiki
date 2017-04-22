@@ -1,2 +1,1 @@
-Welcome to the Schneider-ML-Squad wiki!
-This is the wiki for the Schneider Research Group Cell Microscopy Analysis project. The goal of this project is to create a functional neural network to analyze cell microscopy images and output nucleus location, outline, and a movement vector the the cell across multiple image iterations. Please direct all inquiries to Garrett Jepson at jepsong@oregonstate.edu.
+This is the wiki for the HAL-9000 project. The goal of this project is to create a functional neural network to analyze cell microscopy images and output nucleus location, outline, and a movement vector the the cell across multiple image iterations. Please direct all inquiries to Garrett Jepson at jepsong@oregonstate.edu.
